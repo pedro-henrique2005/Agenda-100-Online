@@ -1,0 +1,229 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0a4b75;
+    color: #ffffff;
+ }
+
+ header{
+    width: 80%;
+    margin: 20px auto 0 auto;
+    background-color: #1e6395af;
+    padding: 15px 30px;
+
+ }
+
+ .header-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+ }
+
+ .logo-link {
+    display: inline-block;
+    background: none !important;
+    padding: 0 !important;
+    width: auto !important;
+    height: auto !important;
+}
+
+ .logo-img {
+    height: 50px;
+    width: auto;
+    display: block;
+    transition: transform 0.3s ease;
+ }
+ 
+.logo-img:hover {
+   transform: scale(1.05);
+    cursor: pointer;
+}
+
+.status-online {
+    font-size: 1.2rem;
+    color: #5dade2; 
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+ main{
+    wwidth: 80%;
+    margin: 30px auto;
+    padding: 40px;
+    background-color: #1e6395ab;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    gap: 40px
+ }
+
+ #contprincipal{
+    flex: 1;
+    flex-direction: column;
+    gap: 20px;
+
+ }
+
+ .texto-chamada {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.texto-sub {
+    font-size: 1rem;
+    color: #d4e6f1;
+}
+
+/* Container para organizar as duas linhas de botões */
+.botoes-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#log {
+    display: flex;
+    gap: 15px;
+}
+
+a {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #0a4b75;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-apresenta {
+    background-color: #5dade2;
+    color: white;
+    width: 100%;
+    max-width: 315px; /* Alinha com os dois botões de baixo */
+}
+
+.btn-apresenta:hover {
+    background-color: #3498db;
+}
+
+.btn-log {
+    width: 150px;
+}
+
+.btn-log:hover {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.btn-login {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-login:hover {
+    background-color: white;
+    color: #0a4b75;
+}
+
+ #fotopag1{
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+ .foto1 {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+ 
+/* Estilos para a página de agenda */
+ .formulario-box {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #1e6395af;
+    border-radius: 12px;
+}
+
+.campo-grupo {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.campo-grupo label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.campo-grupo input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ffffff55;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #333;
+    box-sizing: border-box; /* Garante que não passe da largura do form */
+}
+
+.btn-enviar {
+    width: 100%;
+    padding: 12px;
+    background-color: #0a4b75;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-enviar:hover {
+    background-color: #1e6395;
+    transition: background-color 0.3s ease;
+}
+
+.agenda-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #1e6395af;
+    border-radius: 12px;
+}
+
+.agenda-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.agenda-container ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.agenda-container li {
+    background-color: #ffffff;
+    color: #333;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.agenda-form-box { width: 40%;}
+
+.agenda-list-box { width: 55%;}

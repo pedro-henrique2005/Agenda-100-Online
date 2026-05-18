@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda</title>
+    <link rel="stylesheet" href="/páginaInicial/style.css">
+    <script src="/páginaInicial/cadastro.js"></script>
+    
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>
+                <a href="/páginaInicial/Interface.HTML" class="logo-link">
+                    <img src="/páginaInicial/logo/logo.png" alt="Logo da Agenda" class="logo-img">
+                </a>
+            </h1>
+            <h2 class="status-online">Online</h2>
+        </div>
+    </header>
+
+<main class="agenda-main">
+    <section class="agenda-form-box">
+        <h3>Novo Compromisso</h3>
+        <div class="campo-grupo">
+            <label for="tarefaTitulo">O que vai fazer?</label>
+            <input type="text" id="tarefaTitulo" placeholder="Ex: Reunião de Trabalho">
+        </div>
+        <div class="campo-grupo">
+            <label for="tarefaDataHora">Data e Hora:</label>
+            <input type="datetime-local" id="tarefaDataHora">
+        </div>
+        <button type="button" onclick="adicionarCompromisso()" class="btn-enviar">Agendar</button>
+    </section>
+
+    <section class="agenda-lista-box">
+        <h3>Seus Compromissos</h3>
+        <div id="listaDeTarefas">
+            </div>
+    </section>
+</main>
+    
+</body>
+</html>
